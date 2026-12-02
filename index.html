@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Zianarah Zihan — mahasiswa Teknik Informatika, web developer, dan penggemar UI/UX.">
+  <meta name="theme-color" content="#FFD23F">
+  <title>Zianarah Zihan | Portofolio</title>
+
+  <!-- Bootstrap 5 + Bootstrap Icons (framework CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS eksternal milik sendiri (dimuat setelah Bootstrap agar bisa menimpa) -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbarMenu" data-bs-root-margin="-40% 0px -55% 0px" tabindex="0">
+
+  <!-- ============ a. NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg fixed-top site-nav" id="navbarMenu">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#beranda">
+        <span class="brand-mark" aria-hidden="true">Z</span>
+        <span>Zianarah</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuCollapse"
+              aria-controls="menuCollapse" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuCollapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#keunggulan">Keunggulan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portofolio">Portofolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimoni">Testimoni</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-sm btn-pop" href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ============ b. HERO ============ -->
+    <header class="hero" id="beranda">
+      <i class="deco deco-1 bi bi-star-fill" aria-hidden="true"></i>
+      <i class="deco deco-2 bi bi-heart-fill" aria-hidden="true"></i>
+      <i class="deco deco-3 bi bi-lightning-charge-fill" aria-hidden="true"></i>
+      <span class="deco deco-4" aria-hidden="true"></span>
+
+      <div class="container hero-inner">
+        <div class="row align-items-center gy-5">
+
+          <!-- foto: tampil lebih dulu di HP, di kanan pada laptop -->
+          <div class="col-8 col-sm-6 col-lg-5 mx-auto mx-lg-0 order-1 order-lg-2">
+            <div class="hero-photo-wrap">
+              <img class="hero-photo"
+                   src="https://zianarah.github.io/portofolio-zianarah/images/hero-zianarah.png"
+                   alt="Foto Zianarah Zihan">
+              <span class="sticker s-1"><i class="bi bi-code-slash"></i> Web Developer</span>
+              <span class="sticker s-2"><i class="bi bi-vector-pen"></i> UI/UX</span>
+              <span class="sticker s-3"><i class="bi bi-mortarboard-fill"></i> S1 Informatika</span>
+            </div>
+          </div>
+
+          <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start">
+            <p class="hero-hello">Halo, saya</p>
+            <h1 class="hero-title">Zianarah Zihan</h1>
+            <p class="hero-role">Mahasiswa Teknik Informatika yang suka membuat website dan aplikasi yang enak dipakai.</p>
+            <p class="hero-text">
+              Dari kalkulator metode numerik sampai konsep aplikasi kasir, saya suka
+              menyelesaikan proyek sampai benar-benar jadi.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3">
+              <a href="#portofolio" class="btn btn-lg btn-pop">Lihat portofolio</a>
+              <a href="mailto:zihanzianara@gmail.com" class="btn btn-lg btn-pop-alt">Hubungi saya</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ c. FEATURE ============ -->
+    <section class="section section-feature" id="keunggulan">
+      <div class="container">
+        <div class="section-head">
+          <h2>Yang bisa saya kerjakan</h2>
+          <p>Ringkasan hal-hal yang saya andalkan saat membangun sebuah proyek.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-code-slash"></i></span>
+              <h3>Web yang rapi dan responsif</h3>
+              <p>HTML, CSS, JavaScript, dan Bootstrap. Tampil baik di layar ponsel maupun laptop.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-vector-pen"></i></span>
+              <h3>Desain yang mudah dipakai</h3>
+              <p>Merancang alur dan tampilan aplikasi di Figma sebelum mulai menulis kode.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-box-seam"></i></span>
+              <h3>Aplikasi yang utuh</h3>
+              <p>Lebih suka membuat aplikasi sungguhan sampai selesai daripada latihan yang berhenti di tengah.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-calculator"></i></span>
+              <h3>Logika dan metode numerik</h3>
+              <p>Terbiasa menerjemahkan rumus seperti Euler, Heun, dan Runge-Kutta menjadi program.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ d. ABOUT ============ -->
+    <section class="section section-about" id="tentang">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-8 col-sm-6 col-lg-4 mx-auto mx-lg-0">
+            <img class="about-photo"
+                 src="https://zianarah.github.io/portofolio-zianarah/images/gallery/zia-3.jpg"
+                 alt="Zianarah di jalan dengan latar gunung berawan">
+          </div>
+
+          <div class="col-lg-8">
+            <div class="about-card">
+              <h2>Tentang saya</h2>
+              <p class="about-lead">
+                Saya mahasiswa Teknik Informatika yang suka belajar, membuat, dan membagikan apa yang saya pelajari.
+                Minat saya ada di pengembangan web, desain UI/UX, dan teknologi informasi.
+              </p>
+
+              <dl class="about-facts">
+                <div><dt>Lokasi</dt><dd>Tasikmalaya, Indonesia</dd></div>
+                <div><dt>Pendidikan</dt><dd>S1 Teknik Informatika, Universitas Perjuangan Tasikmalaya</dd></div>
+                <div><dt>Fokus</dt><dd>Pengembangan web dan UI/UX</dd></div>
+                <div><dt>Email</dt><dd><a href="mailto:zihanzianara@gmail.com">zihanzianara@gmail.com</a></dd></div>
+              </dl>
+
+              <ul class="skill-list list-unstyled" aria-label="Keahlian">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li>
+                <li>Python</li><li>PHP</li><li>MySQL</li><li>Figma</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ e. PORTFOLIO ============ -->
+    <section class="section section-portfolio" id="portofolio">
+      <div class="container">
+        <div class="section-head">
+          <h2>Proyek pilihan</h2>
+          <p>Beberapa hal yang sudah saya bangun dan rancang.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <article class="card project-card h-100">
+              <img src="https://zianarah.github.io/portofolio-zianarah/images/projects/numsolve.jpg" class="card-img-top" alt="Tampilan NumSolve" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <span class="project-tag">Aplikasi web</span>
+                <h3 class="card-title">NumSolve</h3>
+                <p class="card-text">Kalkulator metode numerik untuk persamaan diferensial: Euler, Heun, dan Runge-Kutta 4.</p>
+                <a href="https://zianarah.github.io/numsolve/" class="btn btn-sm btn-pop mt-auto align-self-start" target="_blank" rel="noopener">Buka proyek</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3">
+            <article class="card project-card h-100">
+              <img src="https://zianarah.github.io/portofolio-zianarah/images/projects/unicef.jpg" class="card-img-top" alt="Tampilan redesain UNICEF Indonesia" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <span class="project-tag">Redesain</span>
+                <h3 class="card-title">Redesain UNICEF Indonesia</h3>
+                <p class="card-text">Redesain beranda UNICEF Indonesia yang ramah anak, dibuat sebagai tugas kuliah.</p>
+                <a href="https://zianarah.github.io/unicef-zia/" class="btn btn-sm btn-pop mt-auto align-self-start" target="_blank" rel="noopener">Buka proyek</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3">
+            <article class="card project-card h-100">
+              <img src="https://zianarah.github.io/portofolio-zianarah/images/projects/montrax.jpg" class="card-img-top" alt="Tampilan aplikasi MontraX" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <span class="project-tag">Pencatat keuangan</span>
+                <h3 class="card-title">MontraX</h3>
+                <p class="card-text">Aplikasi pencatat uang dengan banyak dompet, riwayat transaksi, dan statistik pengeluaran.</p>
+                <a href="https://typo-sans-44275268.figma.site/" class="btn btn-sm btn-pop mt-auto align-self-start" target="_blank" rel="noopener">Buka proyek</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3">
+            <article class="card project-card h-100">
+              <img src="https://zianarah.github.io/portofolio-zianarah/images/projects/pijopos.jpg" class="card-img-top" alt="Tampilan aplikasi PijoPOS" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <span class="project-tag">Aplikasi kasir</span>
+                <h3 class="card-title">PijoPOS</h3>
+                <p class="card-text">Konsep aplikasi kasir yang memudahkan pengelolaan usaha Pisang Ijo.</p>
+                <a href="https://syntax-circle-79697952.figma.site" class="btn btn-sm btn-pop mt-auto align-self-start" target="_blank" rel="noopener">Buka proyek</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ f. TESTIMONIAL ============ -->
+    <!-- CATATAN: isi testimoni di bawah masih contoh. Ganti dengan ulasan asli dari teman, dosen, atau pengguna. -->
+    <section class="section section-testimonial" id="testimoni">
+      <div class="container">
+        <div class="section-head">
+          <h2>Kata mereka</h2>
+          <p>Ulasan dari orang-orang yang pernah bekerja atau memakai karya saya.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <figure class="quote h-100">
+              <blockquote>
+                <p>Rapi dan teliti. Hasil kerjanya selalu selesai sampai bisa dipakai, bukan setengah jadi.</p>
+              </blockquote>
+              <figcaption><span class="quote-avatar" aria-hidden="true">A</span> Teman satu kelompok</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="quote h-100">
+              <blockquote>
+                <p>Tampilannya enak dilihat dan mudah dipahami, bahkan oleh orang yang baru pertama membukanya.</p>
+              </blockquote>
+              <figcaption><span class="quote-avatar" aria-hidden="true">B</span> Pengguna aplikasi</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="quote h-100">
+              <blockquote>
+                <p>Cepat belajar dan mau mencoba hal baru. Penjelasan kodenya juga mudah diikuti.</p>
+              </blockquote>
+              <figcaption><span class="quote-avatar" aria-hidden="true">C</span> Teman sekelas</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ g. FOOTER ============ -->
+  <footer class="site-footer" id="kontak">
+    <div class="container">
+      <div class="footer-cta">
+        <div>
+          <h2>Punya proyek di kepala?</h2>
+          <p>Ceritakan idenya, saya senang mendengarnya.</p>
+        </div>
+        <a href="mailto:zihanzianara@gmail.com" class="btn btn-lg btn-pop-alt">Kirim email</a>
+      </div>
+
+      <div class="row gy-4 footer-main">
+        <div class="col-md-5">
+          <h3 class="footer-brand">Zianarah Portofolio</h3>
+          <p>Membangun, belajar, dan berbagi ilmu.</p>
+        </div>
+        <div class="col-md-3 col-6">
+          <h4>Jelajahi</h4>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#keunggulan">Keunggulan</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#portofolio">Portofolio</a></li>
+            <li><a href="#testimoni">Testimoni</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-6">
+          <h4>Kontak</h4>
+          <ul class="list-unstyled footer-links">
+            <li><i class="bi bi-envelope-fill"></i> <a href="mailto:zihanzianara@gmail.com">zihanzianara@gmail.com</a></li>
+            <li><i class="bi bi-geo-alt-fill"></i> Tasikmalaya, Indonesia</li>
+            <li><i class="bi bi-github"></i> <a href="https://github.com/zianarah" target="_blank" rel="noopener">github.com/zianarah</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer-copy">© 2026 Zianarah Zihan. Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (navbar, collapse, scrollspy) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
